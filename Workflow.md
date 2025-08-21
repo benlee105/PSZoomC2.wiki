@@ -1,9 +1,9 @@
 
 ## Step 0: Choose your flavour
-PowerShell, Bash or C#? Pick your flavour.
+PowerShell, Bash or C#? Pick your flavour in https://github.com/benlee105/PSZoomC2/releases
 
 ## Step 1: Sign up for Zoom Account
-Sign up for an account on https://marketplace.zoom.us/
+Sign up for a Zoom account on https://marketplace.zoom.us/
 
 ## Step 2: Build a Zoom App
 
