@@ -34,7 +34,7 @@ Sign up for a Zoom account on https://marketplace.zoom.us/
 
 | Description | Screenshot |
 | ------- | :------: |
-| Click App Credentials, copy the Account ID, Client ID and Client Secret. | <img width="990" height="430" alt="image" src="https://github.com/user-attachments/assets/f7a5425d-4e8a-4610-a029-9abde16ec620" /> |
+| Click App Credentials, copy the Account ID, Client ID and Client Secret. **For C#, add creds into Program.cs** | <img width="990" height="430" alt="image" src="https://github.com/user-attachments/assets/f7a5425d-4e8a-4610-a029-9abde16ec620" /> |
 | Fill in the credentials to the script/code! | <img width="449" height="489" alt="image" src="https://github.com/user-attachments/assets/026c6831-9877-48b3-a56e-e48b29ea27d0" /> |
 
 
@@ -49,7 +49,7 @@ Sign up for a Zoom account on https://marketplace.zoom.us/
 
 | Description | Screenshot |
 | ------- | :------: |
-| Fill in the channel name to your script/code! | <img width="449" height="489" alt="image" src="https://github.com/user-attachments/assets/49004fcc-1402-4a39-9336-f3ff2f8d8f8a" /> |
+| Fill in the channel name to your script/code! **For C#, fill channel name into Program.cs** | <img width="449" height="489" alt="image" src="https://github.com/user-attachments/assets/49004fcc-1402-4a39-9336-f3ff2f8d8f8a" /> |
 
 ## Step 8: Run!
 
