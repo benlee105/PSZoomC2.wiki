@@ -1,6 +1,8 @@
 
 ## Step 0: Choose your flavour
-PowerShell, Bash or C#? Pick your flavour in https://github.com/benlee105/PSZoomC2/releases
+PowerShell, Bash or C#?  
+  
+Pick your flavour in https://github.com/benlee105/PSZoomC2/releases
 
 ## Step 1: Sign up for Zoom Account
 Sign up for a Zoom account on https://marketplace.zoom.us/
